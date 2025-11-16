@@ -1,0 +1,13 @@
+# Go
+/bin/
+/pkg/
+/*.out
+
+# Docker 
+.docker
+
+# IDE
+.idea/
+.vscode/
+
+.DS_Store
